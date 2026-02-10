@@ -20,7 +20,7 @@ from telegram.ext import (
 #                              CONFIGURATION
 # ═══════════════════════════════════════════════════════════════════════════════
 
-BOT_TOKEN = "8402731862:AAGEA9vJACAZxs7Pb5iFp29C56wrgjYrbjk"
+BOT_TOKEN = "8372967401:AAHXy4nGkL7TI3nwSDRFM3ovOpMKrFzmqPg"
 DATA_FILE = "users_data.json"
 
 # Conversation states
@@ -1259,3 +1259,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
